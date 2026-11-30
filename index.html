@@ -42,6 +42,75 @@
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 24px;
         }
+
+        .pleeblies-section {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .pleeblies-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            justify-content: center;
+            max-width: 1200px;
+            margin: 20px auto 0 auto;
+        }
+
+        .pleebly-card {
+            background: rgba(30, 41, 59, 0.6);
+            border: 1px solid rgba(148, 163, 184, 0.15);
+            border-radius: 20px;
+            padding: 24px 16px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 220px;
+            height: 260px;
+            text-align: center;
+        }
+
+        .pleebly-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            border-color: rgba(56, 189, 248, 0.5);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+            background: rgba(30, 41, 59, 0.9);
+        }
+
+        .pleebly-icon {
+            width: 120px;
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            flex-shrink: 0;
+        }
+
+        .pleebly-icon img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .pleebly-card h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #f8fafc;
+            margin: 8px 0 0 0;
+            width: 100%;
+        }
+
+        .pleebly-card p {
+            font-size: 0.8rem;
+            color: #94a3b8;
+            margin: 12px 0 0 0;
+            width: 100%;
+        }
         
         .project-card {
             background: rgba(30, 41, 59, 0.6); border: 1px solid rgba(148, 163, 184, 0.15);
@@ -230,6 +299,175 @@
         </div>
     </div>
     
+<!-- Pleeblies section - games developed separately, no company badges -->
+<div class="pleeblies-section">
+    <div class="container">
+        <h2 class="pleeblies-title">Плееблы</h2>
+        <p class="pleeblies-subtitle">Развлекательные игры разных жанров</p>
+        <div class="pleeblies-grid">
+            <!-- Kick The Buddy -->
+            <div class="project-card pleebly-card" onclick="openModal('kick-the-buddy')">
+                <div class="pleebly-icon">
+                    <img src="Kick The Boddy/icon.webp" alt="Kick The Buddy icon">
+                </div>
+                <h3>Kick The Buddy</h3>
+            </div>
+            <!-- Color Roll 3D -->
+            <div class="project-card pleebly-card" onclick="openModal('color-roll-3d')">
+                <div class="pleebly-icon">
+                    <img src="Color Roll 3D/icon.webp" alt="Color Roll 3D icon">
+                </div>
+                <h3>Color Roll 3D</h3>
+            </div>
+            <!-- Kingdom Clash -->
+            <div class="project-card pleebly-card" onclick="openModal('kingdom-clash')">
+                <div class="pleebly-icon">
+                    <img src="Kingdom Clash/icon.webp" alt="Kingdom Clash icon">
+                </div>
+                <h3>Kingdom Clash</h3>
+            </div>
+            <!-- Total Battle -->
+            <div class="project-card pleebly-card" onclick="openModal('total-battle')">
+                <div class="pleebly-icon">
+                    <img src="Total Battle/icon.webp" alt="Total Battle icon">
+                </div>
+                <h3>Total Battle</h3>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Modal for Kick The Buddy -->
+    <div class="modal-overlay" id="modal-kick-the-buddy">
+        <div class="modal modal-large">
+            <div class="modal-close" onclick="closeModal('kick-the-buddy')">×</div>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title">Kick The Buddy</h2>
+                </div>
+                <div class="modal-section">
+                    <h4>Ссылки</h4>
+                    <div class="tech-list">
+                        <a href="https://apps.apple.com/us/app/kick-the-buddy/id1278869953" target="_blank" class="tech-tag-modal link-highlight">App Store</a>
+                    </div>
+                </div>
+                <div class="modal-section">
+                    <h4>Скриншоты</h4>
+                    <div class="modal-images">
+                        <div class="modal-image"><img src="Kick The Boddy/1.webp" alt="Kick The Buddy 1"></div>
+                        <div class="modal-image"><img src="Kick The Boddy/2.webp" alt="Kick The Buddy 2"></div>
+                        <div class="modal-image"><img src="Kick The Boddy/3.webp" alt="Kick The Buddy 3"></div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <div class="contact-links">
+                        <a href="https://github.com/LilChicha127" target="_blank">GitHub</a>
+                        <a href="https://t.me/LilChicha128" target="_blank">Telegram</a>
+                        <a href="mailto:pavlo133712@gmail.com">Email</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!-- Modal for Color Roll 3D -->
+    <div class="modal-overlay" id="modal-color-roll-3d">
+        <div class="modal modal-large">
+            <div class="modal-close" onclick="closeModal('color-roll-3d')">×</div>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title">Color Roll 3D</h2>
+<!-- Modal for Kingdom Clash -->
+    <div class="modal-overlay" id="modal-kingdom-clash">
+        <div class="modal modal-large">
+            <div class="modal-close" onclick="closeModal('kingdom-clash')">×</div>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title">Kingdom Clash</h2>
+                </div>
+                <div class="modal-section">
+                    <h4>Ссылки</h4>
+                    <div class="tech-list">
+                        <a href="https://apps.apple.com/us/app/kingdom-clash-medieval-defense/id1611722542" target="_blank" class="tech-tag-modal link-highlight">App Store</a>
+                    </div>
+                </div>
+                <div class="modal-section">
+                    <h4>Скриншоты</h4>
+                    <div class="modal-images">
+                        <div class="modal-image"><img src="Kingdom Clash/1.webp" alt="Kingdom Clash 1"></div>
+                        <div class="modal-image"><img src="Kingdom Clash/2.webp" alt="Kingdom Clash 2"></div>
+                        <div class="modal-image"><img src="Kingdom Clash/3.webp" alt="Kingdom Clash 3"></div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <div class="contact-links">
+                        <a href="https://github.com/LilChicha127" target="_blank">GitHub</a>
+                        <a href="https://t.me/LilChicha128" target="_blank">Telegram</a>
+                        <a href="mailto:pavlo133712@gmail.com">Email</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                </div>
+                <div class="modal-section">
+                    <h4>Ссылки</h4>
+                    <div class="tech-list">
+                        <a href="https://apps.apple.com/us/app/color-roll-3d-puzzle-art-game/id1526814040" target="_blank" class="tech-tag-modal link-highlight">App Store</a>
+                    </div>
+                </div>
+                <div class="modal-section">
+                    <h4>Скриншоты</h4>
+                    <div class="modal-images">
+                        <div class="modal-image"><img src="Color Roll 3D/1.webp" alt="Color Roll 3D 1"></div>
+                        <div class="modal-image"><img src="Color Roll 3D/2.webp" alt="Color Roll 3D 2"></div>
+                        <div class="modal-image"><img src="Color Roll 3D/3.webp" alt="Color Roll 3D 3"></div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <div class="contact-links">
+                        <a href="https://github.com/LilChicha127" target="_blank">GitHub</a>
+                        <a href="https://t.me/LilChicha128" target="_blank">Telegram</a>
+                        <a href="mailto:pavlo133712@gmail.com">Email</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!-- Modal for Total Battle -->
+    <div class="modal-overlay" id="modal-total-battle">
+        <div class="modal modal-large">
+            <div class="modal-close" onclick="closeModal('total-battle')">×</div>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title">Total Battle</h2>
+                </div>
+                <div class="modal-section">
+                    <h4>Ссылки</h4>
+                    <div class="tech-list">
+                        <a href="https://apps.apple.com/us/app/total-battle-war-strategy/id1274132545" target="_blank" class="tech-tag-modal link-highlight">App Store</a>
+                    </div>
+                </div>
+                <div class="modal-section">
+                    <h4>Скриншоты</h4>
+                    <div class="modal-images">
+                        <div class="modal-image"><img src="Total Battle/1.webp" alt="Total Battle 1"></div>
+                        <div class="modal-image"><img src="Total Battle/2.webp" alt="Total Battle 2"></div>
+                        <div class="modal-image"><img src="Total Battle/3.webp" alt="Total Battle 3"></div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <div class="contact-links">
+                        <a href="https://github.com/LilChicha127" target="_blank">GitHub</a>
+                        <a href="https://t.me/LilChicha128" target="_blank">Telegram</a>
+                        <a href="mailto:pavlo133712@gmail.com">Email</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- Modal windows (unchanged content, but ensure no nesting issues) -->
     <div class="modal-overlay" id="modal-imposter-killer">
         <div class="modal modal-large">
